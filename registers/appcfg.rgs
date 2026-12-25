@@ -1,0 +1,9 @@
+[RGS:APP_CONFIGURE]
+rgsfiles=registry ; The registry files open with RegEDIT.
+txtfiles=notepad  ; The text files open with Notepad.
+cfgfiles=notepad  ; The Configuration Files open with Notepad.
+
+[RGS:FILEEXTENSION]
+registry=*.rgs   ; "*" means any registry file
+textdocs=*.txt   ; "*" means any text file
+configure=*.cfg  ; "*" means any config file

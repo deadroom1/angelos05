@@ -1,0 +1,44 @@
+[RGS:OS_INFO]
+os_name=angel_os
+codename=AG-0.05
+version=0.05
+arch=i386
+kl_version=KL-0.01
+
+kernel=metro-os
+kernel_build=D34DR00M-2
+
+[RGS:DRIVERS]
+keyboard_driver=ps2
+keyboard_active=1
+mouse_driver=none
+mouse_active=0
+; GRUB (Multiboot2) switches the card to a VBE linear framebuffer
+; (800x600x32); without one the kernel falls back to plain VGA text mode.
+vga_driver=framebuffer
+vga_mode=800x600x32
+vga_fallback=vga_text
+vga_active=1
+hdd_driver=ide_pio
+hdd_active=1
+cdrom_driver=atapi
+cdrom_active=1
+sound_driver=adlib
+sound_active=1
+
+[RGS:FILESYSTEM]
+fs_type=angelfs
+fs_version=6
+; primary filesystem
+
+secfs_type=FAT
+secfs_version=32
+; secondary filesystem
+
+[RGS:UI]
+; Desktop look (informational).  The Settings app stores its live
+; values in /SETTINGS.CFG (FAT32: /config/SETTINGS.CFG).
+theme=classic
+style=breeze
+show_clock=1
+show_help=1

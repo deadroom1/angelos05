@@ -1,0 +1,7 @@
+[RGS:USER]
+username=user
+home=/USER
+
+[RGS:UI_OVERRIDES]
+; Example overrides (the Settings app keeps the live values in
+; /SETTINGS.CFG): theme=0..3, clock=1, help=1
